@@ -1,0 +1,60 @@
+export const PLANS = [
+  {
+    id: 'free',
+    name: 'Free',
+    description: 'For solo founders getting organized.',
+    monthlyPrice: '₹0',
+    yearlyPrice: '₹0',
+    periodLabel: 'forever',
+    bgClass: 'bg-card-white',
+    recommended: false,
+    features: [
+      '1 user included',
+      'Up to 25 customers',
+      'Basic task tracking',
+    ],
+  },
+  {
+    id: 'starter',
+    name: 'Starter',
+    description: 'For growing teams tracking daily follow-ups.',
+    monthlyPrice: '₹299',
+    yearlyPrice: '₹239',
+    periodLabel: '/mo',
+    bgClass: 'bg-sticker-khaki',
+    recommended: false,
+    features: [
+      'Up to 3 users',
+      'Up to 500 customers',
+      'Tasks + reminders',
+      'Basic analytics',
+    ],
+  },
+  {
+    id: 'business',
+    name: 'Business',
+    description: 'For established small businesses running full ops.',
+    monthlyPrice: '₹699',
+    yearlyPrice: '₹559',
+    periodLabel: '/mo',
+    bgClass: 'bg-toxic-lime',
+    recommended: true,
+    features: [
+      'Up to 15 users',
+      'Unlimited customers',
+      'Advanced analytics',
+      'Team collaboration',
+      'Priority support',
+    ],
+  },
+]
+
+export const COMPARISON_ROWS = [
+  { feature: 'Users', free: '1 user', starter: '3 users', business: '15 users' },
+  { feature: 'Customers', free: 'Up to 25', starter: '500', business: 'Unlimited' },
+  { feature: 'Tasks', free: true, starter: true, business: true },
+  { feature: 'Reminders', free: false, starter: true, business: true },
+  { feature: 'Analytics', free: false, starter: 'Basic', business: 'Advanced' },
+  { feature: 'Team collaboration', free: false, starter: false, business: true },
+  { feature: 'Support', free: 'Community', starter: 'Email', business: 'Priority' },
+]
