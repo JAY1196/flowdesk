@@ -2,7 +2,7 @@
 
 A portfolio demonstration landing page for **FlowDesk** — a fictional SaaS workspace that helps small businesses manage customers, tasks, and daily operations. Built to showcase SaaS product marketing, UI-led storytelling, and interactive front-end craft (not a real product).
 
-**Live URL:** https://jay1196.github.io/flowdesk-landing/
+**Live URL:** https://jay1196.github.io/flowdesk/
 
 ## Stack
 - **Vite** + **React** (JavaScript)
